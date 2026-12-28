@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="31 33 580 580" role="img" aria-labelledby="title">
+  <title id="title">DynaPulse · Impuls · Duet</title>
+  <defs>
+    <linearGradient id="navy" x1=".2" y1="0" x2=".38" y2="1">
+      <stop stop-color="#061958"/><stop offset=".5" stop-color="#031142"/><stop offset="1" stop-color="#010B37"/>
+    </linearGradient>
+    <linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="455" y1="263" x2="302" y2="547">
+      <stop stop-color="#02C7FA"/><stop offset=".52" stop-color="#0084FF"/><stop offset="1" stop-color="#002FF0"/>
+    </linearGradient>
+    <linearGradient id="arc" gradientUnits="userSpaceOnUse" x1="89" y1="0" x2="312" y2="0">
+      <stop stop-color="#FFCA56" stop-opacity="0"/><stop offset=".37" stop-color="#FFCB5A"/><stop offset="1" stop-color="#FFC456"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2="0" y1="0" y2="1">
+      <stop offset=".83" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="tip" maskUnits="userSpaceOnUse" x="30" y="30" width="590" height="590"><rect x="30" y="30" width="590" height="516" fill="url(#edge)"/></mask>
+    <linearGradient id="upright" gradientUnits="userSpaceOnUse" x1="0" y1="60" x2="0" y2="574">
+      <stop stop-color="#FEC55A" stop-opacity="0"/><stop offset=".14" stop-color="#FFCC60"/><stop offset=".858" stop-color="#FFCC60"/><stop offset="1" stop-color="#FEC55A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="baseline" gradientUnits="userSpaceOnUse" x1="92" x2="550" y1="0" y2="0">
+      <stop stop-color="#FFCA5C" stop-opacity="0"/><stop offset=".16" stop-color="#FFCA5C"/><stop offset=".82" stop-color="#FFCA5C"/><stop offset="1" stop-color="#FFCA5C" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="lowerClip"><path d="M166 376.35C210.5 378.4 237.8 369.5 258.15 339.2Q261.6 334.5 264.2 339.8L287.6 383.3C292.2 392.4 306.4 392.6 311.3 382.5L359.2 281.9Q362.25 276.2 365.75 282L385.9 314.9C391.3 323.6 401.2 324.6 409.1 317.4C435.9 292.8 454.8 279.1 486.6 281.9C488.8 293.4 490.55 306.65 490.55 320.25C490.55 422 409.6 504.5 310 504.5H206A40 40 0 0 1 166 464.5Z"/></clipPath>
+    <linearGradient id="circuitFade" gradientUnits="userSpaceOnUse" x1="166" y1="440" x2="362" y2="411">
+      <stop stop-color="#fff" stop-opacity=".54"/>
+      <stop offset=".23" stop-color="#fff" stop-opacity=".45"/>
+      <stop offset=".52" stop-color="#fff" stop-opacity=".26"/>
+      <stop offset=".76" stop-color="#fff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="circuit" maskUnits="userSpaceOnUse" x="155" y="300" width="240" height="215">
+      <rect x="155" y="300" width="240" height="215" fill="url(#circuitFade)"/>
+    </mask>
+    <clipPath id="upperClip"><path d="M166 349V176A40 40 0 0 1 206 136H310C387 136 452 183 478.6 254.4C448 253 428 261.7 406.5 282.9Q401.9 287.1 398.1 281.5L374.25 240C368.75 230.3 354.3 230.9 349.45 241.2L302.8 340.2Q300.05 346.25 296.9 340.2L275 300.7C270.5 291.8 257.55 290.2 251.6 299.8C229.6 336.15 216.8 353.3 166 349Z"/></clipPath>
+    <radialGradient id="ridgeTint" gradientUnits="userSpaceOnUse" cx="187" cy="177" r="165" gradientTransform="translate(0 21.24) scale(1 .88)">
+      <stop stop-color="#31569C" stop-opacity=".23"/>
+      <stop offset=".33" stop-color="#31569C" stop-opacity=".19"/>
+      <stop offset=".59" stop-color="#31569C" stop-opacity=".12"/>
+      <stop offset=".82" stop-color="#31569C" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#31569C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect id="background" x="31" y="33" width="580" height="580" rx="79" fill="url(#navy)"/>
+  <g id="geometry" fill="none" stroke-width="2.85">
+    <path d="M89 175C140.75 126.75 202.3 102 282 102C409 102 520 193 520 320.25C520 421.8 450 511.8 350.8 542" stroke="url(#arc)" mask="url(#tip)"/>
+    <path d="M165.1 60V574" stroke="url(#upright)"/>
+    <path d="M92 505.4H550" stroke="url(#baseline)"/>
+  </g>
+  <path id="upper" d="M166 349V176A40 40 0 0 1 206 136H310C387 136 452 183 478.6 254.4C448 253 428 261.7 406.5 282.9Q401.9 287.1 398.1 281.5L374.25 240C368.75 230.3 354.3 230.9 349.45 241.2L302.8 340.2Q300.05 346.25 296.9 340.2L275 300.7C270.5 291.8 257.55 290.2 251.6 299.8C229.6 336.15 216.8 353.3 166 349Z" fill="#FFFFFF"/>
+  <g id="fingerprint" clip-path="url(#upperClip)" fill="none" stroke="url(#ridgeTint)" stroke-width="1.75" stroke-linecap="round">
+    <path d="M113 257C167 237 146 202 175 163C202 126 254 121 291 146C334 175 336 237 320 283"/>
+    <path d="M151 173C187 107 258 104 302 141C332 166 344 201 341 236"/>
+    <path d="M193 124C227 101 283 108 311 137C346 171 357 215 345 265"/>
+    <path d="M116 267C163 249 162 226 172 197C186 154 221 132 260 143C299 154 319 187 317 234C316 263 307 284 307 310"/>
+    <path d="M122 277C160 261 172 245 179 211C185 185 198 165 217 156"/>
+    <path d="M230 152C260 146 285 165 296 183C316 218 302 254 298 285C296 299 297 315 301 336"/>
+    <path d="M137 281C166 269 181 248 188 214C196 175 222 153 252 162C285 172 299 200 297 232"/>
+    <path d="M296 246C293 269 283 292 292 324"/>
+    <path d="M130 294C169 282 189 252 197 217C204 184 222 167 244 170C273 174 292 202 286 244C282 271 273 284 281 322"/>
+    <path d="M137 304C167 292 183 273 191 259"/>
+    <path d="M197 248C207 225 205 210 219 191C228 179 242 176 255 185C278 201 280 229 273 257C267 278 267 300 270 322"/>
+    <path d="M148 309C186 289 203 261 213 222C219 198 232 181 249 193C265 203 270 226 264 249"/>
+    <path d="M260 262C255 282 259 310 259 323"/>
+    <path d="M160 315C187 297 199 281 212 251C219 234 221 214 231 204C242 193 259 210 256 234C254 256 239 274 230 289"/>
+    <path d="M230 304C244 290 248 275 249 265"/>
+    <path d="M176 316C207 291 222 258 229 228C232 214 236 210 241 212C251 215 246 236 239 253C229 278 215 293 203 311"/>
+    <path d="M238 224C232 252 218 280 206 293"/>
+    <path d="M197 307Q190 315 182 321"/>
+  </g>
+  <path id="lower" d="M166 376.35C210.5 378.4 237.8 369.5 258.15 339.2Q261.6 334.5 264.2 339.8L287.6 383.3C292.2 392.4 306.4 392.6 311.3 382.5L359.2 281.9Q362.25 276.2 365.75 282L385.9 314.9C391.3 323.6 401.2 324.6 409.1 317.4C435.9 292.8 454.8 279.1 486.6 281.9C488.8 293.4 490.55 306.65 490.55 320.25C490.55 422 409.6 504.5 310 504.5H206A40 40 0 0 1 166 464.5Z" fill="url(#blue)"/>
+  <g id="traces" clip-path="url(#lowerClip)" fill="none" stroke-width="1.25" stroke-linejoin="round" mask="url(#circuit)">
+    <g stroke="#C4F1FF" opacity=".8">
+      <path d="M161 387H220L231 376M161 407H193L203 417H224L245 396H265L271 390M161 441H241L262 420H313L368 365M161 452H195L206 463H248L279 432H320L368 384"/>
+      <path d="M176 504V481L193 464M203 510V492L210 485H254L284 455H334L382 407M243 510V498H262L294 466H337L379 424"/>
+      <circle cx="233.7" cy="373.3" r="3.8"/><circle cx="273.7" cy="387.3" r="3.8"/>
+      <circle cx="195.7" cy="461.3" r="3.8"/>
+    </g>
+    <g stroke="#FFD068">
+      <path d="M161 397H219L243 373M161 430H231L252 409H292M160 478H166L181 463M188 510V487L201 474H252L283 443H303"/>
+      <circle fill="#FFCD63" cx="245.7" cy="370.3" r="3.8"/><circle cx="295.8" cy="409" r="3.8"/>
+      <circle fill="#FFCD63" cx="183.7" cy="460.3" r="3.8"/><circle cx="306.8" cy="443" r="3.8"/>
+      <path d="M210 510L224 496"/>
+      <circle cx="226.7" cy="493.3" r="3.6"/>
+    </g>
+    <g stroke="#D7F4FF" opacity=".58" stroke-width="1.4">
+      <path d="M164 418H185M278 506L304 480H362M300 510L317 493H363M316 402L350 368V333"/>
+      <circle cx="188.4" cy="418" r="3.4"/>
+    </g>
+  </g>
+  <g id="contacts" fill="#FFD074">
+    <circle cx="183.7" cy="460.3" r="3.55" opacity=".69"/>
+    <circle cx="226.7" cy="493.3" r="3.55" opacity=".68"/>
+  </g>
+</svg>
